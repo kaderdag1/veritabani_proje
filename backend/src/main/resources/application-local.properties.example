@@ -1,0 +1,5 @@
+# Bu dosyayi kopyalayip adini application-local.properties yapin
+# ve kendi PostgreSQL bilgilerinizi yazin. (O dosya GitHub'a gonderilmez.)
+spring.datasource.url=jdbc:postgresql://localhost:5432/liman_projesi
+spring.datasource.username=postgres
+spring.datasource.password=SIFRENIZI_YAZIN
