@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1950" viewBox="0 0 980 1950" font-family="Segoe UI, Arial, sans-serif"  xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#888" stroke-width="1.4"/></marker></defs>
+<rect width="980" height="1950" fill="#fff"/>
+<rect x="250" y="40" width="470" height="1880" rx="10" fill="none" stroke="#bbb" stroke-dasharray="5 4"/>
+<text x="485" y="62" text-anchor="middle" font-size="13" fill="#555">Liman ve balıkçılık yönetim sistemi</text>
+<ellipse cx="485" cy="105" rx="125" ry="27" fill="#fdeee0" stroke="#c46a1b" stroke-width="1.4"/>
+<text x="485" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#7a3f0c">Kayıt ol</text>
+<text x="485" y="119" text-anchor="middle" font-size="11.5" fill="#c46a1b">Sadece kaptan ve tekne sahibi</text>
+<line x1="136" y1="410" x2="360" y2="105" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="725" x2="365" y2="115" stroke="#555" stroke-width="1" stroke-dasharray="1 0"/>
+<g transform="translate(0,80)">
+<ellipse cx="485" cy="105" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Çalışan kaydı gir</text>
+<text x="485" y="119" text-anchor="middle" font-size="11.5" fill="#2f8f68">Çalışanlar, unvanlar, tekneye atama</text>
+<ellipse cx="485" cy="185" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="182" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Sefer planla</text>
+<text x="485" y="199" text-anchor="middle" font-size="11.5" fill="#2f8f68">Seferler: çıkış limanı + dönüş limanı</text>
+<ellipse cx="485" cy="265" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Hava durumunu kontrol et</text>
+<text x="485" y="279" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Hava durumu raporları</text>
+<ellipse cx="485" cy="345" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Dönüş limanını belirle</text>
+<text x="485" y="359" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Varış limanı: av buraya indirilir</text>
+<ellipse cx="485" cy="425" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="422" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Av kaydı tut</text>
+<text x="485" y="439" text-anchor="middle" font-size="11.5" fill="#2f8f68">Av kayıtları, balık türleri</text>
+<ellipse cx="485" cy="500" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="497" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Bakım kaydı gir</text>
+<text x="485" y="514" text-anchor="middle" font-size="11.5" fill="#2f8f68">Bakım kayıtları</text>
+<ellipse cx="485" cy="575" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Yakıt ikmal kaydı gir</text>
+<text x="485" y="589" text-anchor="middle" font-size="11.5" fill="#2f8f68">Yakıt ikmal kayıtları</text>
+<ellipse cx="485" cy="655" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="652" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Kayıtları görüntüle</text>
+<text x="485" y="669" text-anchor="middle" font-size="11.5" fill="#2f8f68">Sefer, av, bakım, yakıt</text>
+<ellipse cx="485" cy="730" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="727" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Belgeleri kontrol et</text>
+<text x="485" y="744" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Belge kayıtları</text>
+<ellipse cx="485" cy="805" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="802" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Liman denetimi yap</text>
+<text x="485" y="819" text-anchor="middle" font-size="11.5" fill="#2f8f68">Liman denetimleri</text>
+<ellipse cx="485" cy="880" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="877" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Ruhsat yönet</text>
+<text x="485" y="894" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Ekle, askıya al, iptal et</text>
+<ellipse cx="485" cy="955" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="952" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Ceza uygula</text>
+<text x="485" y="969" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Denetime ceza kes</text>
+<ellipse cx="485" cy="1030" rx="125" ry="27" fill="#fdeee0" stroke="#c46a1b" stroke-width="1.4"/>
+<text x="485" y="1027" text-anchor="middle" font-size="14" font-weight="700" fill="#7a3f0c">Sevkiyat oluştur</text>
+<text x="485" y="1044" text-anchor="middle" font-size="11.5" fill="#c46a1b">Dönüş limanından hale (kaptan)</text>
+<ellipse cx="485" cy="1105" rx="125" ry="27" fill="#fdeee0" stroke="#c46a1b" stroke-width="1.4"/>
+<text x="485" y="1102" text-anchor="middle" font-size="14" font-weight="700" fill="#7a3f0c">Hale satış gir</text>
+<text x="485" y="1119" text-anchor="middle" font-size="11.5" fill="#c46a1b">Satılan balık ve kg fiyatı (alıcı hal)</text>
+<line x1="485" y1="212" x2="485" y2="238" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ok)"/>
+<text x="493" y="229.0" font-size="11.5" fill="#555">«include»</text>
+<path d="M603,195 C685,245 685,305 595,331" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ok)"/>
+<text x="655" y="269.0" font-size="11.5" fill="#555">«include»</text>
+<line x1="485" y1="778" x2="485" y2="757" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ok)"/>
+<text x="493" y="771.5" font-size="11.5" fill="#555">«include»</text>
+<line x1="485" y1="832" x2="485" y2="853" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ok)"/>
+<text x="493" y="846.5" font-size="11.5" fill="#555">«include»</text>
+<path d="M610,955 L680,955 L680,805 L615,805" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ok)"/>
+<text x="687" y="884.0" font-size="11.5" fill="#555">«extend»</text>
+<line x1="485" y1="1057" x2="485" y2="1078" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ok)"/>
+<text x="493" y="1071.5" font-size="11.5" fill="#555">«extend»</text>
+<g stroke="#333" stroke-width="1.6" fill="none"><circle cx="120" cy="312" r="9"/><line x1="120" y1="321" x2="120" y2="348"/><line x1="105" y1="330" x2="135" y2="330"/><line x1="120" y1="348" x2="108" y2="366"/><line x1="120" y1="348" x2="132" y2="366"/></g>
+<text x="120" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Kaptan</text>
+<line x1="136" y1="330" x2="360" y2="105" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="330" x2="360" y2="185" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="330" x2="360" y2="425" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="330" x2="360" y2="500" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="330" x2="360" y2="575" stroke="#555" stroke-width="1"/>
+<g stroke="#333" stroke-width="1.6" fill="none"><circle cx="120" cy="627" r="9"/><line x1="120" y1="636" x2="120" y2="663"/><line x1="105" y1="645" x2="135" y2="645"/><line x1="120" y1="663" x2="108" y2="681"/><line x1="120" y1="663" x2="132" y2="681"/></g>
+<text x="120" y="699" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Tekne sahibi</text>
+<text x="120" y="714" text-anchor="middle" font-size="11.5" fill="#666">(kaptan değilse)</text>
+<line x1="136" y1="645" x2="360" y2="655" stroke="#555" stroke-width="1"/>
+<g stroke="#333" stroke-width="1.6" fill="none"><circle cx="120" cy="852" r="9"/><line x1="120" y1="861" x2="120" y2="888"/><line x1="105" y1="870" x2="135" y2="870"/><line x1="120" y1="888" x2="108" y2="906"/><line x1="120" y1="888" x2="132" y2="906"/></g>
+<text x="120" y="924" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Liman denetçisi</text>
+<line x1="136" y1="870" x2="360" y2="805" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="870" x2="360" y2="955" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="870" x2="360" y2="880" stroke="#555" stroke-width="1"/>
+<g stroke="#333" stroke-width="1.6" fill="none"><circle cx="860" cy="1202" r="9"/><line x1="860" y1="1211" x2="860" y2="1238"/><line x1="845" y1="1220" x2="875" y2="1220"/><line x1="860" y1="1238" x2="848" y2="1256"/><line x1="860" y1="1238" x2="872" y2="1256"/></g>
+<text x="860" y="1274" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Hal görevlisi</text>
+<line x1="844" y1="1220" x2="610" y2="1180" stroke="#555" stroke-width="1"/>
+<line x1="844" y1="1220" x2="610" y2="1255" stroke="#555" stroke-width="1"/>
+<line x1="844" y1="1220" x2="610" y2="1330" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="330" x2="360" y2="1030" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="330" x2="360" y2="1105" stroke="#555" stroke-width="1"/>
+<ellipse cx="485" cy="1180" rx="125" ry="27" fill="#fdeee0" stroke="#c46a1b" stroke-width="1.4"/>
+<text x="485" y="1177" text-anchor="middle" font-size="14" font-weight="700" fill="#7a3f0c">Hale ulaştığını onayla</text>
+<text x="485" y="1194" text-anchor="middle" font-size="11.5" fill="#c46a1b">Sevkiyatı teslim alır</text>
+<ellipse cx="485" cy="1255" rx="125" ry="27" fill="#fdeee0" stroke="#c46a1b" stroke-width="1.4"/>
+<text x="485" y="1252" text-anchor="middle" font-size="14" font-weight="700" fill="#7a3f0c">Sevkiyat ve satışları gör</text>
+<text x="485" y="1269" text-anchor="middle" font-size="11.5" fill="#c46a1b">Sadece görüntüleme</text>
+<ellipse cx="485" cy="1330" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="1327" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Hal bilgilerini yönet</text>
+<text x="485" y="1344" text-anchor="middle" font-size="11.5" fill="#2f8f68">Haller, haldeki stok</text>
+<ellipse cx="485" cy="1405" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="1402" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Tekne sahibi ekle</text>
+<text x="485" y="1419" text-anchor="middle" font-size="11.5" fill="#2f8f68">Ad, TC/vergi no, telefon</text>
+<ellipse cx="485" cy="1480" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="1477" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Liman yönet</text>
+<text x="485" y="1494" text-anchor="middle" font-size="11.5" fill="#2f8f68">Limanlar: ekle, düzenle (ad, il, ilçe)</text>
+<line x1="136" y1="330" x2="360" y2="1405" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="870" x2="360" y2="1480" stroke="#555" stroke-width="1"/>
+<ellipse cx="485" cy="1555" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="1552" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Balık türlerini yönet</text>
+<text x="485" y="1569" text-anchor="middle" font-size="11.5" fill="#2f8f68">Ad, en küçük boy, av yasağı dönemi</text>
+<line x1="136" y1="330" x2="360" y2="1555" stroke="#555" stroke-width="1"/>
+<ellipse cx="485" cy="1630" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="1627" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Ceza ödemesini takip et</text>
+<text x="485" y="1644" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Ödendi / itiraz, geciken cezalar</text>
+<ellipse cx="485" cy="1705" rx="125" ry="27" fill="#ebe9fb" stroke="#6a5fd0" stroke-width="1.4"/>
+<text x="485" y="1702" text-anchor="middle" font-size="14" font-weight="700" fill="#3e3596">Belge ve ceza türü tanımla</text>
+<text x="485" y="1719" text-anchor="middle" font-size="11.5" fill="#6a5fd0">Zorunlu belge, varsayılan ceza tutarı</text>
+<ellipse cx="485" cy="1780" rx="125" ry="27" fill="#e3f4ec" stroke="#2f8f68" stroke-width="1.4"/>
+<text x="485" y="1777" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c43">Kullanıcı ve rol yönet</text>
+<text x="485" y="1794" text-anchor="middle" font-size="11.5" fill="#2f8f68">Kullanıcı ekle, rol ver, pasifleştir</text>
+<line x1="136" y1="870" x2="360" y2="1630" stroke="#555" stroke-width="1"/>
+<line x1="136" y1="870" x2="360" y2="1705" stroke="#555" stroke-width="1"/>
+<g stroke="#333" stroke-width="1.6" fill="none"><circle cx="860" cy="1712" r="9"/><line x1="860" y1="1721" x2="860" y2="1748"/><line x1="845" y1="1730" x2="875" y2="1730"/><line x1="860" y1="1748" x2="848" y2="1766"/><line x1="860" y1="1748" x2="872" y2="1766"/></g>
+<text x="860" y="1784" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Admin</text>
+<text x="860" y="1799" text-anchor="middle" font-size="11.5" fill="#666">(diğer her şeyi de yapabilir)</text>
+<line x1="844" y1="1730" x2="610" y2="1780" stroke="#555" stroke-width="1"/>
+<path d="M740,180 h205 l15,15 v250 h-220 z" fill="#fffbe6" stroke="#c9a227"/>
+<text x="750" y="202" font-size="12" fill="#5c4a00" font-weight="700" xml:space="preserve">Balığın yolu:</text>
+<text x="750" y="222" font-size="12" fill="#5c4a00"  xml:space="preserve">1. Sefer planlanır:</text>
+<text x="750" y="242" font-size="12" fill="#5c4a00"  xml:space="preserve">   çıkış + dönüş limanı</text>
+<text x="750" y="402" font-size="11" fill="#5c4a00" font-style="italic" xml:space="preserve">* Sefer için teknenin o gün</text>
+<text x="750" y="417" font-size="11" fill="#5c4a00" font-style="italic" xml:space="preserve">  geçerli ruhsatı olmalı</text>
+<text x="750" y="262" font-size="12" fill="#5c4a00"  xml:space="preserve">2. Tekne dönüş limanına</text>
+<text x="750" y="282" font-size="12" fill="#5c4a00"  xml:space="preserve">   varır, av limana indirilir</text>
+<text x="750" y="302" font-size="12" fill="#5c4a00"  xml:space="preserve">3. Kaptan sevkiyat girer:</text>
+<text x="750" y="322" font-size="12" fill="#5c4a00"  xml:space="preserve">   dönüş limanı → hal</text>
+<text x="750" y="342" font-size="12" fill="#5c4a00"  xml:space="preserve">4. Hal görevlisi hale</text>
+<text x="750" y="362" font-size="12" fill="#5c4a00"  xml:space="preserve">   ulaştığını onaylar</text>
+<text x="750" y="382" font-size="12" fill="#5c4a00"  xml:space="preserve">5. Kaptan balığı hale satar</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZjYxNGJjNC1hZjRjLTQ1NTItYjlkYi1jODI4NzUwNjg3ZWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJ8qMKoVgkl2KiTrEsJUHlIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowNzMzYzlmNS0zNjM5LTRhYzktOGU3MC04ZDYxNmUwY2I2OGZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNobEzL2hhUi1BNl6jaCyRKAAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggT3aCUlVX6xQyEHWPy8z6OQcaL+JZSpyIrhn0I/aBlX6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJbQjsi49K+l9bs/px+NrXoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJG6hBgzjbsCYCNHXTk8uau2fo2tK6VvSUXZ4HuMiAKiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTCtZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVmNjE0YmM0LWFmNGMtNDU1Mi1iOWRiLWM4Mjg3NTA2ODdlZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY4ZGYzZTBjLTFjNzYtNGU1Ni05ZGQzLTVhN2FiZTk2OTE4ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBPdoJSVVfrFDIQdY/LzPo5Bxov4llKnIiuGfQj9oGVfqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggADVOSn0Yix5FiwWm0yahWXVgfwJP4frvRqYlQ9JyKp+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggILUttLv0QsyEOLtAK6Soh5yM4V+3BhbaH5lD9wzyM6l0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQO41RWv+tXKi+DMR0aN2dz07rCPhgX1ru5L8W988SAz7NI3cRwsBtrOm5vKveN0omQCMLcyKMO5g7ORlkkoJbFQ=</c2pa:manifest></metadata></svg>
